@@ -1,0 +1,118 @@
+.nav-header {
+    display: flex;
+    flex-direction: column;
+}
+.header {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding: 0px 0px 0px 5px;
+    background-color: #000;
+    color: white;
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.portada {
+    width: 100%;
+    height: 150px;
+    background: linear-gradient(to left, #474849 0%, #357abd 100%);
+}
+
+.portada h1 {
+    font-size: 60px;
+    color: white;
+    padding-left: 20%;
+    padding-top: 15px;
+    margin: 0;
+}
+
+.portada p {
+    font-size: 20px;
+    color: #b8d4e8;
+    padding-left: 20%;
+    margin: 0;
+}
+
+.login-seccion {
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.login-contenedor {
+    background: #c8e3f5;
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+.contenedor-title {
+    display: flex;
+}
+.contenedor-title > div {
+    width: 80%;
+    height: 45px;
+    border-bottom: 2px solid rgb(17, 133, 211);
+    margin-left: 10px;
+}
+.login-title {
+    font-size: 28px;
+    color: #2c5f8d;
+}
+
+.form-cabecera {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.form-cabecera p {
+    font-size: 16px;
+    color: #3498db;
+    font-weight: 600;
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.form-cabecera input {
+    flex: 1;
+    padding: 8px 12px;
+    font-size: 15px;
+    border: 1px solid #999;
+    background-color: white;
+    box-shadow: inset 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.form-footer {
+    display: flex;
+    gap: 95px;
+    align-items: center;
+    margin-top: 25px;
+    border-top: 2px solid rgba(129, 66, 116, 0.781);
+}
+
+.form-footer p {
+    font-size: 15px;
+    font-weight: bold;
+    color: #2c5f8d;
+}
+
+.btn {
+    padding: 8px 35px;
+    font-size: 15px;
+    background: linear-gradient(to top, #e8f4f8 0%, #66a5c7 100%);
+    border: 2px solid #fff;
+    font-weight: 600;
+    color: black;
+}
+
+.footer {
+    background: #1a3a52;
+    color: white;
+    padding: 20px 30px;
+    font-size: 20Fpx;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
